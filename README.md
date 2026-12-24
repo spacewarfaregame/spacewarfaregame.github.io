@@ -1,2 +1,2 @@
-# starvanguardsupport-ship-it.github.io
-Star Vanguard Game
+https://spacewarfaregame.github.io
+Space Warfare
