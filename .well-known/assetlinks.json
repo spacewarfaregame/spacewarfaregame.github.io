@@ -1,1 +1,8 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.klystronstudios.spacewarfare","sha256_cert_fingerprints":["7E:6C:3A:7E:93:FB:37:45:F4:75:1E:04:E5:45:92:2F:23:BB:E3:9B:F6:40:45:33:FA:F2:B6:3B:B5:BB:45:A2"]}}]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.klystronstudios.spacewarfare",
+        "sha256_cert_fingerprints": ["8C:87:1B:8B:C9:EB:BD:8F:B4:61:48:14:BC:50:82:03:AB:A1:E5:6E:92:F0:C2:C8:A2:FA:67:C4:5F:16:8D:8E"]
+      }
+    }]
