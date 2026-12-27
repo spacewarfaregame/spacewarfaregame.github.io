@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.klystronstudios.spacewarfare",
-        "sha256_cert_fingerprints": ["00:2C:0E:DC:34:F4:EC:19:41:32:A9:44:2C:F9:74:8F:8E:05:5B:E7:F9:FB:B4:72:E1:EC:35:2B:D7:88:6B:07"]
+        "sha256_cert_fingerprints": ["91:32:3E:97:CD:C6:BF:2D:AC:63:65:47:EC:D1:A7:0C:8E:0D:93:2F:39:70:45:27:F6:84:D5:F7:62:56:BD:74"]
       }
     }]
